@@ -1,0 +1,42 @@
+{
+  "url": "https://perfstack.dev",
+  "server": {
+    "port": 2368,
+    "host": "127.0.0.1"
+  },
+  "database": {
+    "client": "mysql",
+    "connection": {
+      "host": "127.0.0.1",
+      "user": "root",
+      "password": "sbrQp10",
+      "database": "blog_prod"
+    }
+  },
+  "mail": {
+    "transport": "SMTP",
+    "from": "support@sorba.ai",
+    "options": {
+      "host": "smtp.office365.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "support@sorba.ai",
+        "pass": "sbrQp1012345"
+      }
+    }
+  },
+  "logging": {
+    "transports": [
+      "file",
+      "stdout"
+    ]
+  },
+  "process": "systemd",
+  "security": {
+    "staffDeviceVerification": true
+  },
+  "paths": {
+    "contentPath": "/var/www/ghost-blog/content"
+  }
+}
